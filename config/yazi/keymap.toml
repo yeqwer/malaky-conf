@@ -1,0 +1,11 @@
+# Extra keys (prepend = take priority over the defaults).
+
+[[mgr.prepend_keymap]]
+on  = "M"
+run = "plugin mount"
+desc = "Mount manager (mount/unmount/eject)"
+
+[[mgr.prepend_keymap]]
+on  = "C"
+run = "plugin ouch"
+desc = "Compress selection into an archive (ouch, zip by default)"

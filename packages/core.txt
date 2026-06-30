@@ -1,0 +1,23 @@
+# Core desktop — official repo packages (always installed).
+# One package per line; comments and blank lines are ignored.
+
+hyprland
+uwsm
+quickshell
+kitty
+fish
+yazi
+starship
+btop
+cava
+gtk3
+gtk4
+nwg-displays
+wireplumber
+playerctl
+wl-clipboard
+hyprshot
+hyprpicker
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk

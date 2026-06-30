@@ -1,0 +1,26 @@
+# -- Openers --------------------------------------------------------------
+[opener]
+# Default editor -> Zed (GUI). orphan = true: yazi does not wait for it to
+# close and does not kill the editor on exit. yazi attaches the "edit" opener
+# to text/code files via its default [open] rules, so we override it here.
+edit = [
+  { run = 'zeditor --new "$@"', desc = "Open in Zed (new window)", orphan = true, for = "unix" },
+]
+# Extract archives "here" via ouch (ndtoan96/ouch plugin + ouch CLI).
+extract = [
+  { run = 'ouch d -y "$@"', desc = "Extract here with ouch", for = "unix" },
+]
+
+# -- Open rules -----------------------------------------------------------
+[open]
+# Enter on an archive -> extract (the "extract" opener); contents show in the preview below.
+prepend_rules = [
+  { mime = "application/{*zip,tar,bzip2,7z*,rar,xz,zstd,java-archive}", use = "extract" },
+]
+
+# -- Plugin previewers ----------------------------------------------------
+[plugin]
+# Preview archive contents in the right pane (ouch plugin).
+prepend_previewers = [
+  { mime = "application/{*zip,tar,bzip2,7z*,rar,xz,zstd,java-archive}", run = "ouch" },
+]

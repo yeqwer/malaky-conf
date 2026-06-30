@@ -1,0 +1,4 @@
+# Optional app packages, keyed by module name (see install.sh OPTIONAL_MODULES).
+# Currently empty — everything is part of core. Add entries here if you later
+# introduce a selectable module, e.g.:
+#   obs:  obs-studio

@@ -1,0 +1,6 @@
+# Core desktop — AUR packages (always installed, via the AUR helper).
+# noctalia-shell pulls quickshell as a dependency.
+
+noctalia-shell
+xdg-desktop-portal-termfilechooser
+bibata-cursor-theme-bin

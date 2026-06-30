@@ -1,0 +1,17 @@
+# Editor / OS noise
+*.bak
+*.swp
+*~
+.DS_Store
+
+# User-owned override files (created by install.sh, never tracked)
+config/hypr/custom.lua
+config/hypr/gpu/active.lua
+config/hypr/monitors.conf
+config/kitty/custom.conf
+config/kitty/current-theme.conf
+config/noctalia/settings.user.json
+
+# Local install state
+.install-state
+config/hypr/noctalia/noctalia-colors.conf

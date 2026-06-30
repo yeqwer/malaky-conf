@@ -1,0 +1,6 @@
+# Session-wide environment variables (UWSM sources this file at startup).
+# The Bibata cursor is installed as a package (bibata-cursor-theme-bin), so it
+# lives in /usr/share/icons — already on the default search path. UWSM does not
+# export XCURSOR_PATH itself, so we set it explicitly.
+export XCURSOR_THEME=Bibata-Modern-Classic
+export XCURSOR_PATH="$HOME/.local/share/icons:/usr/share/icons"
